@@ -39,7 +39,7 @@ int main()
 
 	while (!glfwWindowShouldClose(window))
 	{
-		glClearColor(0.1f, 0.1f, 0.1f, 1.0f);
+		glClearColor(1.0f, 1.0f, 1.0f, 1.0f);
 		glClear(GL_COLOR_BUFFER_BIT);
 
 		glBegin(GL_TRIANGLES);
@@ -51,7 +51,7 @@ int main()
 
 		glBegin(GL_TRIANGLES);
 		glVertex2f(-0.6f, -0.3f);
-		glColor3f(0.2f, 0.1f, 0.1f);
+		glColor3f(0.2f, 1.0f, 1.0f);
 		glVertex2f(0.6f, 0.3f);
 		glVertex2f(0.6f, -0.3f);
 		glEnd();
